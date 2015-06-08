@@ -3,6 +3,8 @@ Frankie and I sat together on June 8, 2015, to talk through ideas for improving 
 
 Here are my notes.
 
+Generally, I think OP suffers a bit because it's hard to see any of the people involved, be they you and the team, or plaque hunters (one of whom added 1000 plaques!). Try to celebrate the humans more by making a page for each person that shows all their plaques (and facets of those plaques).
+
 # The Home Page
 * Be clearer about what plaques are, use bigger photos, definition etc. Maybe list the different types/colours?
 * Copy/tone is all over the place - be more active? “Open Plaques lists 35,398 commemorative plaques across the world. These plaques tell us stories about people and place in history. Add your favorite plaque today!” (or whatever)
@@ -28,6 +30,7 @@ Here are my notes.
 * Turn off mouse scroll on map (Some people like it. I hate it!)
 * Use bigger photo
 * Browse by subject?
+* Great example of a place where you can show a human; the creator of the plaque. Even generating a page for every uploader of photos would be good.
 
 # Search
 * http://openplaques.org/search?utf8=%E2%9C%93&phrase=EC2A+4RQ doesn't work!
